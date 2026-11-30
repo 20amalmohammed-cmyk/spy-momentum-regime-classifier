@@ -37,6 +37,6 @@ Can historical price momentum predict future returns of the SPY ETF? While many 
 
 ## 📂 Repository Structure
 ```text
-├── 1.ipynb                # Complete analysis (Stages 1-5)
+├── spy_momentum_regime_analysis.ipynb            # Complete analysis (Stages 1-5)
 ├── figures/               # Generated plots (EDA, Overfitting, ROC, etc.)
 └── README.md              # Project documentation
